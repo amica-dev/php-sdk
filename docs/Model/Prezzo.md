@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 **sconto3** | **float** | Terzo sconto percentuale, applicato a seguito dell&#39;applicazione di &#x60;Sconto2&#x60; Il valore è una frazione: &#x60;0.05&#x60; corrisponde al 5%. | [optional]
 **sconto4** | **float** | Quarto sconto percentuale, applicato a seguito dell&#39;applicazione di &#x60;Sconto3&#x60; Il valore è una frazione: &#x60;0.05&#x60; corrisponde al 5%. | [optional]
 **ricarico** | **float** | Ricarico (percentuale) da applicare sul costo del prodotto (o della prestazione). Se utilizzato, &#x60;Importo&#x60; viene ignorato. | [optional]
-**provvigione_agente** | **float** | Provvigione corrisposta all&#39;agente, in percentuale. | [optional]
-**provvigione_capo_area** | **float** | Provvigione corrisposta al capo area, in percentuale. | [optional]
+**provvigione_agente** | **float** | Provvigione corrisposta all&#39;agente, in percentuale. Il valore è una frazione: &#x60;0.05&#x60; corrisponde al 5%. | [optional]
+**provvigione_capo_area** | **float** | Provvigione corrisposta al capo area, in percentuale. Il valore è una frazione: &#x60;0.025&#x60; corrisponde al 2,5%. | [optional]
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)
